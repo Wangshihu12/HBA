@@ -1,6 +1,22 @@
 {
   "files.associations": {
     "thread": "cpp",
-    "fstream": "cpp"
-  }
+    "fstream": "cpp",
+    "*.ipp": "cpp",
+    "array": "cpp",
+    "bitset": "cpp",
+    "string_view": "cpp",
+    "hash_map": "cpp",
+    "hash_set": "cpp",
+    "initializer_list": "cpp",
+    "utility": "cpp",
+    "valarray": "cpp"
+  },
+  "ros.distro": "noetic",
+  "python.autoComplete.extraPaths": [
+    "/opt/ros/noetic/lib/python3/dist-packages"
+  ],
+  "python.analysis.extraPaths": [
+    "/opt/ros/noetic/lib/python3/dist-packages"
+  ]
 }
